@@ -1,0 +1,13 @@
+# Linhas de app/ executadas pela suíte de aceite.
+# Os dados e o HTML ficam em results/, fora do Git.
+
+[run]
+include = app/*
+data_file = results/.coverage
+
+[report]
+show_missing = True
+
+[html]
+directory = results/coverage
+title = Cobertura de linhas
